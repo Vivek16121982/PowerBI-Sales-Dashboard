@@ -3,25 +3,23 @@
 An interactive Power BI dashboard built using employee sales data to provide actionable business insights. The dashboard helps analyze sales performance, employee contributions, departmental trends, and key business metrics through interactive visualizations and advanced analytics.
 
 ---
-
 ## 📸 Dashboard Screenshots
 
 ### Overview Dashboard
 
-screenshorts/d1.png
+![Overview Dashboard](screenshorts/d1.png)
 
 ### Employee Analysis
 
-screenshorts/d2.png
+![Employee Analysis](screenshorts/d2.png)
 
 ### Sales Analysis
 
-screenshorts/D3.png
+![Sales Analysis](screenshorts/D3.png)
 
 ### Advanced Analytics
 
-screenshorts/D4.png
-
+![Advanced Analytics](screenshorts/D4.png)
 ---
 
 ## 🚀 Project Overview
